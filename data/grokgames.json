@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-16T01:30:00.000Z",
+  "updated_at": "2026-12-02T07:00:00.000Z",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -24777,15 +24777,100 @@
       "first_seen": "2026-10-16T01:30:00.000Z",
       "last_seen": "2026-10-16T01:30:00.000Z",
       "published_at": "2026-10-15T09:59:11.000Z"
+    },
+    {
+      "id": "warship-workshop",
+      "title": "Warship Workshop",
+      "description": "Free 3D warship builder and space auto battler — build from 289 parts and 30 hulls, set a tactic, press FIGHT, and climb a 1000-place ladder.",
+      "play_url": "https://antgames.ai/play/warship-workshop/",
+      "source_url": "https://antgames.ai/",
+      "found_via": "Creator submission (Ant Games); built with heavy AI assistance (Claude models).",
+      "found_via_network": "catalog",
+      "screenshot_path": "screenshots/warship-workshop.jpg",
+      "screenshot_score": null,
+      "screenshot_score_notes": "Creator-provided gameplay thumbnail (640x360). Rating left to catalog maintainers.",
+      "first_seen": "2026-12-02T07:00:00.000Z",
+      "last_seen": "2026-12-02T07:00:00.000Z",
+      "made_with": "uncertain",
+      "engine": "Three.js",
+      "category": "strategy",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "iframe": true
+    },
+    {
+      "id": "bridge-stress-test",
+      "title": "Bridge Stress Test",
+      "description": "Free bridge-building physics simulation — build with timber, rope, iron and steel, run a train over it, and watch stress colours and slow-motion break replays across 60 levels.",
+      "play_url": "https://antgames.ai/play/bridge-stress-test/",
+      "source_url": "https://antgames.ai/",
+      "found_via": "Creator submission (Ant Games); built with heavy AI assistance (Claude models).",
+      "found_via_network": "catalog",
+      "screenshot_path": "screenshots/bridge-stress-test.jpg",
+      "screenshot_score": null,
+      "screenshot_score_notes": "Creator-provided gameplay thumbnail (640x360). Rating left to catalog maintainers.",
+      "first_seen": "2026-12-02T07:00:00.000Z",
+      "last_seen": "2026-12-02T07:00:00.000Z",
+      "made_with": "uncertain",
+      "category": "physics",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "iframe": true
+    },
+    {
+      "id": "scarecrow-smasher",
+      "title": "Scarecrow Smasher",
+      "description": "Free arena brawler where you only move — an iron ball on a chain swings by itself and smashes scarecrows across 8 waves and the Scarecrow King, with 26 cards.",
+      "play_url": "https://antgames.ai/play/scarecrow-smasher/",
+      "source_url": "https://antgames.ai/",
+      "found_via": "Creator submission (Ant Games); built with heavy AI assistance (Claude models).",
+      "found_via_network": "catalog",
+      "screenshot_path": "screenshots/scarecrow-smasher.jpg",
+      "screenshot_score": null,
+      "screenshot_score_notes": "Creator-provided gameplay thumbnail (640x360). Rating left to catalog maintainers.",
+      "first_seen": "2026-12-02T07:00:00.000Z",
+      "last_seen": "2026-12-02T07:00:00.000Z",
+      "made_with": "uncertain",
+      "category": "brawler",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "iframe": true
+    },
+    {
+      "id": "star-against-the-dark",
+      "title": "Star Against the Dark",
+      "description": "Free space survivor-like roguelite with a custom HDR WebGL2 renderer — you are a star and your orbiting worlds are your weapons; line them up for alignment beams across 5 epochs and 5 bosses.",
+      "play_url": "https://antgames.ai/play/star-against-the-dark/",
+      "source_url": "https://antgames.ai/",
+      "found_via": "Creator submission (Ant Games); built with heavy AI assistance (Claude models).",
+      "found_via_network": "catalog",
+      "screenshot_path": "screenshots/star-against-the-dark.jpg",
+      "screenshot_score": null,
+      "screenshot_score_notes": "Creator-provided gameplay thumbnail (640x360). Rating left to catalog maintainers.",
+      "first_seen": "2026-12-02T07:00:00.000Z",
+      "last_seen": "2026-12-02T07:00:00.000Z",
+      "made_with": "uncertain",
+      "category": "survivors-like",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "iframe": true
     }
   ],
   "totals": {
-    "games": 434,
+    "games": 438,
     "by_made_with": {
       "opus-5.5": 260,
       "astra": 64,
       "sonnet-5.5": 13,
-      "uncertain": 4,
+      "uncertain": 8,
       "unknown": 89,
       "gemini-4-argon": 4
     }
